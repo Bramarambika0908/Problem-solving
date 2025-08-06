@@ -15,4 +15,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1078-remove-outermost-parentheses](https://github.com/Bramarambika0908/Problem-solving/tree/master/1078-remove-outermost-parentheses) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/Bramarambika0908/Problem-solving/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
