@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Bramarambika0908/Problem-solving/tree/master/0002-add-two-numbers) |
+| [1440-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/Bramarambika0908/Problem-solving/tree/master/1440-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [2383-add-two-integers](https://github.com/Bramarambika0908/Problem-solving/tree/master/2383-add-two-integers) |
 | [2608-count-the-digits-that-divide-a-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/2608-count-the-digits-that-divide-a-number) |
 ## String
