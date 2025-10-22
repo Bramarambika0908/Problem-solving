@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Bramarambika0908/Problem-solving/tree/master/0001-two-sum) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Bramarambika0908/Problem-solving/tree/master/0160-intersection-of-two-linked-lists) |
+| [1039-find-the-town-judge](https://github.com/Bramarambika0908/Problem-solving/tree/master/1039-find-the-town-judge) |
 ## Two Pointers
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Bramarambika0908/Problem-solving/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [1039-find-the-town-judge](https://github.com/Bramarambika0908/Problem-solving/tree/master/1039-find-the-town-judge) |
 ## Tree
 |  |
 | ------- |
@@ -95,4 +97,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/Bramarambika0908/Problem-solving/tree/master/0096-unique-binary-search-trees) |
+## Graph
+|  |
+| ------- |
+| [1039-find-the-town-judge](https://github.com/Bramarambika0908/Problem-solving/tree/master/1039-find-the-town-judge) |
 <!---LeetCode Topics End-->
