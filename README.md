@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Bramarambika0908/Problem-solving/tree/master/0002-add-two-numbers) |
 | [0096-unique-binary-search-trees](https://github.com/Bramarambika0908/Problem-solving/tree/master/0096-unique-binary-search-trees) |
+| [0258-add-digits](https://github.com/Bramarambika0908/Problem-solving/tree/master/0258-add-digits) |
 | [1440-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/Bramarambika0908/Problem-solving/tree/master/1440-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [2383-add-two-integers](https://github.com/Bramarambika0908/Problem-solving/tree/master/2383-add-two-integers) |
 | [2608-count-the-digits-that-divide-a-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/2608-count-the-digits-that-divide-a-number) |
@@ -102,4 +103,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1039-find-the-town-judge](https://github.com/Bramarambika0908/Problem-solving/tree/master/1039-find-the-town-judge) |
 | [1916-find-center-of-star-graph](https://github.com/Bramarambika0908/Problem-solving/tree/master/1916-find-center-of-star-graph) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Bramarambika0908/Problem-solving/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Bramarambika0908/Problem-solving/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
