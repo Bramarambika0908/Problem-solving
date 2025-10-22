@@ -4,11 +4,11 @@ class Solution {
             return num;
         }
         int sum=0;
-        int temp=num%10;
-        num=num/10;
-        sum=temp+num;
-        if(sum<10){
-            return sum;
+        
+        
+        while(num>0){
+            sum+=num%10;
+            num=num/10;
         }
         return addDigits(sum);
     }
