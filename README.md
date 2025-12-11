@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Bramarambika0908/Problem-solving/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0136-single-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0136-single-number) |
 | [1039-find-the-town-judge](https://github.com/Bramarambika0908/Problem-solving/tree/master/1039-find-the-town-judge) |
 ## Tree
 |  |
@@ -124,4 +125,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Bramarambika0908/Problem-solving/tree/master/0258-add-digits) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
