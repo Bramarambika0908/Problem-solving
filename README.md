@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Bramarambika0908/Problem-solving/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0155-min-stack](https://github.com/Bramarambika0908/Problem-solving/tree/master/0155-min-stack) |
 | [1078-remove-outermost-parentheses](https://github.com/Bramarambika0908/Problem-solving/tree/master/1078-remove-outermost-parentheses) |
 ## Linked List
 |  |
@@ -149,4 +150,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Bramarambika0908/Problem-solving/tree/master/2778-sum-of-squares-of-special-elements) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/Bramarambika0908/Problem-solving/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
