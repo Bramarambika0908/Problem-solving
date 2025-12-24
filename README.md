@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Bramarambika0908/Problem-solving/tree/master/0042-trapping-rain-water) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Bramarambika0908/Problem-solving/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Bramarambika0908/Problem-solving/tree/master/0155-min-stack) |
 | [1078-remove-outermost-parentheses](https://github.com/Bramarambika0908/Problem-solving/tree/master/1078-remove-outermost-parentheses) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Bramarambika0908/Problem-solving/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Bramarambika0908/Problem-solving/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/Bramarambika0908/Problem-solving/tree/master/0042-trapping-rain-water) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/Bramarambika0908/Problem-solving/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Bramarambika0908/Problem-solving/tree/master/0160-intersection-of-two-linked-lists) |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Bramarambika0908/Problem-solving/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Bramarambika0908/Problem-solving/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/Bramarambika0908/Problem-solving/tree/master/0042-trapping-rain-water) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0136-single-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Bramarambika0908/Problem-solving/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -133,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Bramarambika0908/Problem-solving/tree/master/0042-trapping-rain-water) |
 | [0096-unique-binary-search-trees](https://github.com/Bramarambika0908/Problem-solving/tree/master/0096-unique-binary-search-trees) |
 | [0509-fibonacci-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0509-fibonacci-number) |
 ## Graph
@@ -173,4 +177,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Bramarambika0908/Problem-solving/tree/master/0011-container-with-most-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Bramarambika0908/Problem-solving/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
