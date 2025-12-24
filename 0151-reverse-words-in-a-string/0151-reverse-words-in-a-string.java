@@ -1,16 +1,13 @@
 class Solution {
     public String reverseWords(String s) {
-        ArrayList <String>list=new ArrayList<>();
-        String []str= s.trim().split("\\s+");
-        
-        for(String word:str){
-            
-           
-            list.add(word);
-
+        String[] words=s.split("\\s+");
+        StringBuilder res= new StringBuilder();
+        for(int i=words.length-1;i>=0;i--){
+            res.append(words[i]);
+            if(i!=0){
+                res.append(" ");
+            }
         }
-        Collections.reverse(list);
-
-        return String.join(" ",list);
+        return res.toString().trim();
     }
 }
