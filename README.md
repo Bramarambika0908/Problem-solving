@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Bramarambika0908/Problem-solving/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Bramarambika0908/Problem-solving/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0009-palindrome-number) |
+| [0070-climbing-stairs](https://github.com/Bramarambika0908/Problem-solving/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Bramarambika0908/Problem-solving/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Bramarambika0908/Problem-solving/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0189-rotate-array) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Bramarambika0908/Problem-solving/tree/master/0042-trapping-rain-water) |
+| [0070-climbing-stairs](https://github.com/Bramarambika0908/Problem-solving/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Bramarambika0908/Problem-solving/tree/master/0096-unique-binary-search-trees) |
 | [0509-fibonacci-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0509-fibonacci-number) |
 ## Graph
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Bramarambika0908/Problem-solving/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0509-fibonacci-number) |
 ## Enumeration
 |  |
