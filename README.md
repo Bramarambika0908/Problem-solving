@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Bramarambika0908/Problem-solving/tree/master/0258-add-digits) |
 | [0507-perfect-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/1137-n-th-tribonacci-number) |
 | [1440-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/Bramarambika0908/Problem-solving/tree/master/1440-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [2383-add-two-integers](https://github.com/Bramarambika0908/Problem-solving/tree/master/2383-add-two-integers) |
 | [2608-count-the-digits-that-divide-a-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/2608-count-the-digits-that-divide-a-number) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Bramarambika0908/Problem-solving/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0213-house-robber-ii) |
 | [0509-fibonacci-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/1137-n-th-tribonacci-number) |
 ## Graph
 |  |
 | ------- |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/Bramarambika0908/Problem-solving/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/1137-n-th-tribonacci-number) |
 ## Enumeration
 |  |
 | ------- |
