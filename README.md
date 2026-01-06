@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0680-valid-palindrome-ii) |
 | [1078-remove-outermost-parentheses](https://github.com/Bramarambika0908/Problem-solving/tree/master/1078-remove-outermost-parentheses) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Bramarambika0908/Problem-solving/tree/master/1796-second-largest-digit-in-a-string) |
+| [1859-sorting-the-sentence](https://github.com/Bramarambika0908/Problem-solving/tree/master/1859-sorting-the-sentence) |
 ## Stack
 |  |
 | ------- |
@@ -198,4 +199,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Bramarambika0908/Problem-solving/tree/master/0042-trapping-rain-water) |
+## Sorting
+|  |
+| ------- |
+| [1859-sorting-the-sentence](https://github.com/Bramarambika0908/Problem-solving/tree/master/1859-sorting-the-sentence) |
 <!---LeetCode Topics End-->
