@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Bramarambika0908/Problem-solving/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0213-house-robber-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/Bramarambika0908/Problem-solving/tree/master/0300-longest-increasing-subsequence) |
 | [0518-coin-change-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0518-coin-change-ii) |
 | [1039-find-the-town-judge](https://github.com/Bramarambika0908/Problem-solving/tree/master/1039-find-the-town-judge) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Bramarambika0908/Problem-solving/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/Bramarambika0908/Problem-solving/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/Bramarambika0908/Problem-solving/tree/master/0098-validate-binary-search-tree) |
+| [0300-longest-increasing-subsequence](https://github.com/Bramarambika0908/Problem-solving/tree/master/0300-longest-increasing-subsequence) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/Bramarambika0908/Problem-solving/tree/master/0096-unique-binary-search-trees) |
 | [0198-house-robber](https://github.com/Bramarambika0908/Problem-solving/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0213-house-robber-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/Bramarambika0908/Problem-solving/tree/master/0300-longest-increasing-subsequence) |
 | [0509-fibonacci-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0518-coin-change-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/1137-n-th-tribonacci-number) |
