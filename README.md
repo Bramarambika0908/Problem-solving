@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Bramarambika0908/Problem-solving/tree/master/0001-two-sum) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Bramarambika0908/Problem-solving/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/Bramarambika0908/Problem-solving/tree/master/0169-majority-element) |
 | [1039-find-the-town-judge](https://github.com/Bramarambika0908/Problem-solving/tree/master/1039-find-the-town-judge) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Bramarambika0908/Problem-solving/tree/master/1796-second-largest-digit-in-a-string) |
 ## Two Pointers
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Bramarambika0908/Problem-solving/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0169-majority-element](https://github.com/Bramarambika0908/Problem-solving/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Bramarambika0908/Problem-solving/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0213-house-robber-ii) |
@@ -214,5 +216,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Bramarambika0908/Problem-solving/tree/master/0169-majority-element) |
 | [1859-sorting-the-sentence](https://github.com/Bramarambika0908/Problem-solving/tree/master/1859-sorting-the-sentence) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Bramarambika0908/Problem-solving/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Bramarambika0908/Problem-solving/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
