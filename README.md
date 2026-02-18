@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Bramarambika0908/Problem-solving/tree/master/0001-two-sum) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Bramarambika0908/Problem-solving/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Bramarambika0908/Problem-solving/tree/master/0169-majority-element) |
+| [0349-intersection-of-two-arrays](https://github.com/Bramarambika0908/Problem-solving/tree/master/0349-intersection-of-two-arrays) |
 | [1039-find-the-town-judge](https://github.com/Bramarambika0908/Problem-solving/tree/master/1039-find-the-town-judge) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Bramarambika0908/Problem-solving/tree/master/1796-second-largest-digit-in-a-string) |
 ## Two Pointers
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Bramarambika0908/Problem-solving/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Bramarambika0908/Problem-solving/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/Bramarambika0908/Problem-solving/tree/master/0349-intersection-of-two-arrays) |
 | [0541-reverse-string-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0541-reverse-string-ii) |
 | [0680-valid-palindrome-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0680-valid-palindrome-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0977-squares-of-a-sorted-array) |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0213-house-robber-ii) |
 | [0283-move-zeroes](https://github.com/Bramarambika0908/Problem-solving/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/Bramarambika0908/Problem-solving/tree/master/0300-longest-increasing-subsequence) |
+| [0349-intersection-of-two-arrays](https://github.com/Bramarambika0908/Problem-solving/tree/master/0349-intersection-of-two-arrays) |
 | [0518-coin-change-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0518-coin-change-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0977-squares-of-a-sorted-array) |
 | [1039-find-the-town-judge](https://github.com/Bramarambika0908/Problem-solving/tree/master/1039-find-the-town-judge) |
@@ -159,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/Bramarambika0908/Problem-solving/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/Bramarambika0908/Problem-solving/tree/master/0098-validate-binary-search-tree) |
 | [0300-longest-increasing-subsequence](https://github.com/Bramarambika0908/Problem-solving/tree/master/0300-longest-increasing-subsequence) |
+| [0349-intersection-of-two-arrays](https://github.com/Bramarambika0908/Problem-solving/tree/master/0349-intersection-of-two-arrays) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -222,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Bramarambika0908/Problem-solving/tree/master/0169-majority-element) |
+| [0349-intersection-of-two-arrays](https://github.com/Bramarambika0908/Problem-solving/tree/master/0349-intersection-of-two-arrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0977-squares-of-a-sorted-array) |
 | [1859-sorting-the-sentence](https://github.com/Bramarambika0908/Problem-solving/tree/master/1859-sorting-the-sentence) |
 ## Divide and Conquer
