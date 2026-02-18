@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Bramarambika0908/Problem-solving/tree/master/0283-move-zeroes) |
 | [0541-reverse-string-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0541-reverse-string-ii) |
 | [0680-valid-palindrome-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0680-valid-palindrome-ii) |
+| [0977-squares-of-a-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/Bramarambika0908/Problem-solving/tree/master/1768-merge-strings-alternately) |
 ## Database
 |  |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Bramarambika0908/Problem-solving/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/Bramarambika0908/Problem-solving/tree/master/0300-longest-increasing-subsequence) |
 | [0518-coin-change-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0518-coin-change-ii) |
+| [0977-squares-of-a-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0977-squares-of-a-sorted-array) |
 | [1039-find-the-town-judge](https://github.com/Bramarambika0908/Problem-solving/tree/master/1039-find-the-town-judge) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Bramarambika0908/Problem-solving/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Bramarambika0908/Problem-solving/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Bramarambika0908/Problem-solving/tree/master/0169-majority-element) |
+| [0977-squares-of-a-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0977-squares-of-a-sorted-array) |
 | [1859-sorting-the-sentence](https://github.com/Bramarambika0908/Problem-solving/tree/master/1859-sorting-the-sentence) |
 ## Divide and Conquer
 |  |
