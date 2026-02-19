@@ -1,19 +1,17 @@
 class Solution {
     public int missingNumber(int[] nums) {
         Arrays.sort(nums);
-        int n=nums.length+1;
+        int n=nums.length;
         
-        int sum=0;
-        int cum=0;
+        int sum=n*(n+1)/2;
+        int csum=0;
 
-        for(int i=0;i<n;i++){
-            sum+=i;
-        }
+        
 
         for(int y:nums){
-            cum+=y;
+            csum+=y;
         }
-        int miss= sum-cum;
+        int miss= sum-csum;
         return miss;
     }
 }
