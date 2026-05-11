@@ -11,7 +11,7 @@ class Solution {
                 lastbpos=position[i];
             }
 
-            if(balls==m){
+            if(balls>=m){
                 return true;
             }
         }
