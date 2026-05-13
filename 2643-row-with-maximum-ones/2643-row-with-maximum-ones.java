@@ -14,7 +14,7 @@ class Solution {
 
                 if(mat[i][j] == 1) {
 
-                    ones++;
+                    ones+=mat[i][j];
                 }
             }
 
