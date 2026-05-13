@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Bramarambika0908/Problem-solving/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0213-house-robber-ii) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Bramarambika0908/Problem-solving/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0287-find-the-duplicate-number) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/Bramarambika0908/Problem-solving/tree/master/0162-find-peak-element) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/Bramarambika0908/Problem-solving/tree/master/0300-longest-increasing-subsequence) |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Bramarambika0908/Problem-solving/tree/master/0004-median-of-two-sorted-arrays) |
 | [0169-majority-element](https://github.com/Bramarambika0908/Problem-solving/tree/master/0169-majority-element) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0240-search-a-2d-matrix-ii) |
 ## Counting
 |  |
 | ------- |
@@ -299,5 +302,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Bramarambika0908/Problem-solving/tree/master/0074-search-a-2d-matrix) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0240-search-a-2d-matrix-ii) |
 | [2643-row-with-maximum-ones](https://github.com/Bramarambika0908/Problem-solving/tree/master/2643-row-with-maximum-ones) |
 <!---LeetCode Topics End-->
