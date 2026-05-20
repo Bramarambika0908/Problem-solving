@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/Bramarambika0908/Problem-solving/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Bramarambika0908/Problem-solving/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Bramarambika0908/Problem-solving/tree/master/0875-koko-eating-bananas) |
+| [0918-maximum-sum-circular-subarray](https://github.com/Bramarambika0908/Problem-solving/tree/master/0918-maximum-sum-circular-subarray) |
 | [0977-squares-of-a-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Bramarambika0908/Problem-solving/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1039-find-the-town-judge](https://github.com/Bramarambika0908/Problem-solving/tree/master/1039-find-the-town-judge) |
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/Bramarambika0908/Problem-solving/tree/master/0300-longest-increasing-subsequence) |
 | [0509-fibonacci-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0518-coin-change-ii) |
+| [0918-maximum-sum-circular-subarray](https://github.com/Bramarambika0908/Problem-solving/tree/master/0918-maximum-sum-circular-subarray) |
 | [1137-n-th-tribonacci-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/Bramarambika0908/Problem-solving/tree/master/1143-longest-common-subsequence) |
 ## Graph
@@ -314,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Bramarambika0908/Problem-solving/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Bramarambika0908/Problem-solving/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0240-search-a-2d-matrix-ii) |
+| [0918-maximum-sum-circular-subarray](https://github.com/Bramarambika0908/Problem-solving/tree/master/0918-maximum-sum-circular-subarray) |
 ## Counting
 |  |
 | ------- |
@@ -335,4 +338,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0219-contains-duplicate-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/Bramarambika0908/Problem-solving/tree/master/0643-maximum-average-subarray-i) |
+## Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/Bramarambika0908/Problem-solving/tree/master/0918-maximum-sum-circular-subarray) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/Bramarambika0908/Problem-solving/tree/master/0918-maximum-sum-circular-subarray) |
 <!---LeetCode Topics End-->
