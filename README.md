@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Bramarambika0908/Problem-solving/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0560-subarray-sum-equals-k](https://github.com/Bramarambika0908/Problem-solving/tree/master/0560-subarray-sum-equals-k) |
 | [1039-find-the-town-judge](https://github.com/Bramarambika0908/Problem-solving/tree/master/1039-find-the-town-judge) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Bramarambika0908/Problem-solving/tree/master/1796-second-largest-digit-in-a-string) |
 ## Two Pointers
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Bramarambika0908/Problem-solving/tree/master/0485-max-consecutive-ones) |
 | [0518-coin-change-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0540-single-element-in-a-sorted-array) |
+| [0560-subarray-sum-equals-k](https://github.com/Bramarambika0908/Problem-solving/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/Bramarambika0908/Problem-solving/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Bramarambika0908/Problem-solving/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0977-squares-of-a-sorted-array) |
@@ -315,4 +317,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Bramarambika0908/Problem-solving/tree/master/0303-range-sum-query-immutable) |
+| [0560-subarray-sum-equals-k](https://github.com/Bramarambika0908/Problem-solving/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
