@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Bramarambika0908/Problem-solving/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0509-fibonacci-number) |
+| [0523-continuous-subarray-sum](https://github.com/Bramarambika0908/Problem-solving/tree/master/0523-continuous-subarray-sum) |
 | [1137-n-th-tribonacci-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/1137-n-th-tribonacci-number) |
 | [1440-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/Bramarambika0908/Problem-solving/tree/master/1440-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [2383-add-two-integers](https://github.com/Bramarambika0908/Problem-solving/tree/master/2383-add-two-integers) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Bramarambika0908/Problem-solving/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0523-continuous-subarray-sum](https://github.com/Bramarambika0908/Problem-solving/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Bramarambika0908/Problem-solving/tree/master/0560-subarray-sum-equals-k) |
 | [1039-find-the-town-judge](https://github.com/Bramarambika0908/Problem-solving/tree/master/1039-find-the-town-judge) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Bramarambika0908/Problem-solving/tree/master/1796-second-largest-digit-in-a-string) |
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0485-max-consecutive-ones](https://github.com/Bramarambika0908/Problem-solving/tree/master/0485-max-consecutive-ones) |
 | [0518-coin-change-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0518-coin-change-ii) |
+| [0523-continuous-subarray-sum](https://github.com/Bramarambika0908/Problem-solving/tree/master/0523-continuous-subarray-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Bramarambika0908/Problem-solving/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/Bramarambika0908/Problem-solving/tree/master/0704-binary-search) |
@@ -317,5 +320,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Bramarambika0908/Problem-solving/tree/master/0303-range-sum-query-immutable) |
+| [0523-continuous-subarray-sum](https://github.com/Bramarambika0908/Problem-solving/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Bramarambika0908/Problem-solving/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
