@@ -14,6 +14,8 @@ class Solution {
 
             if(prefix>0){
                 count++;
+            }else{
+                break;
             }
 
         }
