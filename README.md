@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1552-magnetic-force-between-two-balls](https://github.com/Bramarambika0908/Problem-solving/tree/master/1552-magnetic-force-between-two-balls) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Bramarambika0908/Problem-solving/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Bramarambika0908/Problem-solving/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2587-rearrange-array-to-maximize-prefix-score](https://github.com/Bramarambika0908/Problem-solving/tree/master/2587-rearrange-array-to-maximize-prefix-score) |
 | [2643-row-with-maximum-ones](https://github.com/Bramarambika0908/Problem-solving/tree/master/2643-row-with-maximum-ones) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Bramarambika0908/Problem-solving/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Tree
@@ -299,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Bramarambika0908/Problem-solving/tree/master/0011-container-with-most-water) |
 | [0376-wiggle-subsequence](https://github.com/Bramarambika0908/Problem-solving/tree/master/0376-wiggle-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0680-valid-palindrome-ii) |
+| [2587-rearrange-array-to-maximize-prefix-score](https://github.com/Bramarambika0908/Problem-solving/tree/master/2587-rearrange-array-to-maximize-prefix-score) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -315,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/Bramarambika0908/Problem-solving/tree/master/0977-squares-of-a-sorted-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Bramarambika0908/Problem-solving/tree/master/1552-magnetic-force-between-two-balls) |
 | [1859-sorting-the-sentence](https://github.com/Bramarambika0908/Problem-solving/tree/master/1859-sorting-the-sentence) |
+| [2587-rearrange-array-to-maximize-prefix-score](https://github.com/Bramarambika0908/Problem-solving/tree/master/2587-rearrange-array-to-maximize-prefix-score) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -339,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/Bramarambika0908/Problem-solving/tree/master/0303-range-sum-query-immutable) |
 | [0523-continuous-subarray-sum](https://github.com/Bramarambika0908/Problem-solving/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Bramarambika0908/Problem-solving/tree/master/0560-subarray-sum-equals-k) |
+| [2587-rearrange-array-to-maximize-prefix-score](https://github.com/Bramarambika0908/Problem-solving/tree/master/2587-rearrange-array-to-maximize-prefix-score) |
 ## Sliding Window
 |  |
 | ------- |
