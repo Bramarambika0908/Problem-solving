@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Bramarambika0908/Problem-solving/tree/master/0001-two-sum) |
+| [0073-set-matrix-zeroes](https://github.com/Bramarambika0908/Problem-solving/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/Bramarambika0908/Problem-solving/tree/master/0128-longest-consecutive-sequence) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Bramarambika0908/Problem-solving/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Bramarambika0908/Problem-solving/tree/master/0169-majority-element) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Bramarambika0908/Problem-solving/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/Bramarambika0908/Problem-solving/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Bramarambika0908/Problem-solving/tree/master/0053-maximum-subarray) |
+| [0073-set-matrix-zeroes](https://github.com/Bramarambika0908/Problem-solving/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Bramarambika0908/Problem-solving/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Bramarambika0908/Problem-solving/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -345,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/Bramarambika0908/Problem-solving/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Bramarambika0908/Problem-solving/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0240-search-a-2d-matrix-ii) |
 | [2643-row-with-maximum-ones](https://github.com/Bramarambika0908/Problem-solving/tree/master/2643-row-with-maximum-ones) |
