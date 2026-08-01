@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Bramarambika0908/Problem-solving/tree/master/0412-fizz-buzz) |
 | [0541-reverse-string-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0541-reverse-string-ii) |
 | [0680-valid-palindrome-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0680-valid-palindrome-ii) |
+| [0796-rotate-string](https://github.com/Bramarambika0908/Problem-solving/tree/master/0796-rotate-string) |
 | [1078-remove-outermost-parentheses](https://github.com/Bramarambika0908/Problem-solving/tree/master/1078-remove-outermost-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/Bramarambika0908/Problem-solving/tree/master/1143-longest-common-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/Bramarambika0908/Problem-solving/tree/master/1768-merge-strings-alternately) |
@@ -319,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Bramarambika0908/Problem-solving/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0796-rotate-string](https://github.com/Bramarambika0908/Problem-solving/tree/master/0796-rotate-string) |
 ## Greedy
 |  |
 | ------- |
