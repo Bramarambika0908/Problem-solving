@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0541-reverse-string-ii) |
 | [0680-valid-palindrome-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0680-valid-palindrome-ii) |
 | [0796-rotate-string](https://github.com/Bramarambika0908/Problem-solving/tree/master/0796-rotate-string) |
+| [1021-remove-outermost-parentheses](https://github.com/Bramarambika0908/Problem-solving/tree/master/1021-remove-outermost-parentheses) |
 | [1078-remove-outermost-parentheses](https://github.com/Bramarambika0908/Problem-solving/tree/master/1078-remove-outermost-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/Bramarambika0908/Problem-solving/tree/master/1143-longest-common-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/Bramarambika0908/Problem-solving/tree/master/1768-merge-strings-alternately) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Bramarambika0908/Problem-solving/tree/master/0042-trapping-rain-water) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Bramarambika0908/Problem-solving/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Bramarambika0908/Problem-solving/tree/master/0155-min-stack) |
+| [1021-remove-outermost-parentheses](https://github.com/Bramarambika0908/Problem-solving/tree/master/1021-remove-outermost-parentheses) |
 | [1078-remove-outermost-parentheses](https://github.com/Bramarambika0908/Problem-solving/tree/master/1078-remove-outermost-parentheses) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Bramarambika0908/Problem-solving/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Linked List
