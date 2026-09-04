@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2608-count-the-digits-that-divide-a-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/2608-count-the-digits-that-divide-a-number) |
 | [3099-harshad-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/3099-harshad-number) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Bramarambika0908/Problem-solving/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3875-construct-uniform-parity-array-i](https://github.com/Bramarambika0908/Problem-solving/tree/master/3875-construct-uniform-parity-array-i) |
 ## String
 |  |
 | ------- |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2587-rearrange-array-to-maximize-prefix-score](https://github.com/Bramarambika0908/Problem-solving/tree/master/2587-rearrange-array-to-maximize-prefix-score) |
 | [2643-row-with-maximum-ones](https://github.com/Bramarambika0908/Problem-solving/tree/master/2643-row-with-maximum-ones) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Bramarambika0908/Problem-solving/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3875-construct-uniform-parity-array-i](https://github.com/Bramarambika0908/Problem-solving/tree/master/3875-construct-uniform-parity-array-i) |
 ## Tree
 |  |
 | ------- |
