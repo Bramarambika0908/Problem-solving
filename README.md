@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/Bramarambika0908/Problem-solving/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Bramarambika0908/Problem-solving/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Bramarambika0908/Problem-solving/tree/master/0345-reverse-vowels-of-a-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/Bramarambika0908/Problem-solving/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/Bramarambika0908/Problem-solving/tree/master/0412-fizz-buzz) |
 | [0541-reverse-string-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Bramarambika0908/Problem-solving/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Bramarambika0908/Problem-solving/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0387-first-unique-character-in-a-string](https://github.com/Bramarambika0908/Problem-solving/tree/master/0387-first-unique-character-in-a-string) |
 | [0523-continuous-subarray-sum](https://github.com/Bramarambika0908/Problem-solving/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Bramarambika0908/Problem-solving/tree/master/0560-subarray-sum-equals-k) |
 | [1039-find-the-town-judge](https://github.com/Bramarambika0908/Problem-solving/tree/master/1039-find-the-town-judge) |
@@ -380,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Bramarambika0908/Problem-solving/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Bramarambika0908/Problem-solving/tree/master/0229-majority-element-ii) |
+| [0387-first-unique-character-in-a-string](https://github.com/Bramarambika0908/Problem-solving/tree/master/0387-first-unique-character-in-a-string) |
 ## Matrix
 |  |
 | ------- |
@@ -404,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Bramarambika0908/Problem-solving/tree/master/0387-first-unique-character-in-a-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Bramarambika0908/Problem-solving/tree/master/0918-maximum-sum-circular-subarray) |
 ## Monotonic Queue
 |  |
